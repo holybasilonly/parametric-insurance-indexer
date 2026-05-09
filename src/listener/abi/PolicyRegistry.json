@@ -1,0 +1,43 @@
+{
+  "contractName": "PolicyRegistry",
+  "abi": [
+    {
+      "type": "event",
+      "name": "PolicyCreated",
+      "inputs": [
+        { "name": "policyId",    "type": "bytes32", "indexed": true },
+        { "name": "holder",      "type": "address", "indexed": true },
+        { "name": "productType", "type": "bytes32", "indexed": true }
+      ]
+    },
+    {
+      "type": "event",
+      "name": "PolicyActivated",
+      "inputs": [
+        { "name": "policyId", "type": "bytes32", "indexed": true }
+      ]
+    },
+    {
+      "type": "event",
+      "name": "PolicyCancelled",
+      "inputs": [
+        { "name": "policyId",  "type": "bytes32", "indexed": true },
+        { "name": "initiator", "type": "address", "indexed": true }
+      ]
+    },
+    {
+      "type": "event",
+      "name": "PolicyExpired",
+      "inputs": [
+        { "name": "policyId", "type": "bytes32", "indexed": true }
+      ]
+    },
+    {
+      "type": "event",
+      "name": "PolicyClaimed",
+      "inputs": [
+        { "name": "policyId", "type": "bytes32", "indexed": true }
+      ]
+    }
+  ]
+}

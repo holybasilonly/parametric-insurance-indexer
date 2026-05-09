@@ -1,0 +1,26 @@
+{
+  "contractName": "ClaimsProcessor",
+  "abi": [
+    {
+      "type": "event",
+      "name": "ClaimTriggered",
+      "inputs": [
+        { "name": "policyId",      "type": "bytes32", "indexed": true },
+        { "name": "holder",        "type": "address", "indexed": true },
+        { "name": "observedValue", "type": "int256",  "indexed": false },
+        { "name": "threshold",     "type": "int256",  "indexed": false },
+        { "name": "payoutAmount",  "type": "uint256", "indexed": false }
+      ]
+    },
+    {
+      "type": "event",
+      "name": "ClaimRejected",
+      "inputs": [
+        { "name": "policyId",      "type": "bytes32", "indexed": true },
+        { "name": "observedValue", "type": "int256",  "indexed": false },
+        { "name": "threshold",     "type": "int256",  "indexed": false },
+        { "name": "reason",        "type": "string",  "indexed": false }
+      ]
+    }
+  ]
+}
